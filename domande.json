@@ -1,0 +1,200 @@
+{
+    "fanteria": [
+        {
+            "domanda": "Nello sbarco truppe a terra la prima cosa da fare è mettere in sicurezza la Nave.",
+
+            "opzioni": [
+                "Vero",
+                "Falso"
+            ],
+            "corretta": 1
+        },
+        {
+            "domanda": "Quando si assalta un edificio/zona la priorità è sempre entrare velocemente, dividersi e metterlo in sicurezza.",
+
+            "opzioni": [
+                "Vero",
+                "Falso"
+            ],
+            "corretta": 1
+        },
+        {
+            "domanda": "In formazione ogni operatore può avere un compito/ruolo specifico ed un equipaggiamento diverso.",
+
+            "opzioni": [
+                "Vero",
+                "Falso"
+            ],
+            "corretta": 0
+        },
+        {
+            "domanda": "Quando il caposquadra chiama “copertura/cover” si continua in quello “status” anche se non si hanno più contatti nemici fino al contrordine.",
+
+            "opzioni": [
+                "Vero",
+                "Falso"
+            ],
+            "corretta": 0
+        },
+        {
+            "domanda": "Quando si cammina in formazione ma non c'è apparente pericolo si può autonomamente andare in ordine sparso.",
+
+            "opzioni": [
+                "Vero",
+                "Falso"
+            ],
+            "corretta": 1
+        },
+        {
+            "domanda": "Quando si cammina in formazione ma non c'è apparente pericolo si può autonomamente andare in ordine sparso.",
+
+            "opzioni": [
+                "Vero",
+                "Falso"
+            ],
+            "corretta": 0
+        },
+        {
+            "domanda": "Quando si cammina in formazione ma non c'è apparente pericolo si può autonomamente andare in ordine sparso.",
+
+            "opzioni": [
+                "Vero",
+                "Falso"
+            ],
+            "corretta": 1
+        },
+        {
+            "domanda": "la maggior parte della formazione è stata sgominata/abbattuta meglio ritirasi e riorganizzare.",
+
+            "opzioni": [
+                "Vero",
+                "Falso"
+
+            ],
+            "corretta": 0
+        },
+        {
+            "domanda": "La mia postazione/compito/ruolo difensivo non è necessaria perché non c'è nessuno, posso abbandonare e andare a dare una mano",
+
+            "opzioni": [
+                "Vero",
+                "Falso"
+            ],
+            "corretta": 1
+        },
+        {
+            "domanda": "Una Manovra a tenaglia è sempre la miglior strategia",
+
+            "opzioni": [
+                "Vero",
+                "Falso"
+            ],
+            "corretta": 1
+        }
+    ],
+    "pilota": [
+        {
+            "domanda": "Quali sono gli assi di movimento e rotazione di una nave nello spazio?",
+
+            "opzioni": [
+                "B, C, D",
+                "F, G, H",
+                "X, Y, Z",
+                "E, R, T"
+            ],
+            "corretta": 2
+        },
+        {
+            "domanda": " Come vengono chiamati i movimenti di una nave nello spazio in base ai propri assi?",
+
+            "opzioni": [
+                "Pitch, Yaw, Roll, Strafe",
+                "Cake, Apple, Sugar, Cinnamon",
+                "Thrust, Vector, Land, Take Off",
+                "Alpha, Bravo, Charlie, Echo"
+            ],
+            "corretta": 0
+        },
+        {
+            "domanda": "Per “Thrust” cosa intendiamo",
+
+            "opzioni": [
+                "Il peso della nave influenzato dalla gravità del pianeta in cui ci troviamo",
+                "La spinta generata dai motori principali e motori vettoriali",
+                "L'energia generata dagli apparati elettronici della nave",
+                "La fiducia che nutri per un altro membro dell'equipaggio"
+            ],
+            "corretta": 1
+        },
+        {
+            "domanda": "Quando si attiva la SCM (Standard Control Mode) cosa accade?",
+            "opzioni": [
+                "La nave si spegne",
+                "Gli scudi collassano, le armi si disattivano, si attiva il Quantum Drive e la nave è pronta per affrontare una missione esplorativa o fare un lungo viaggio",
+                "I motori vettoriali si spengono",
+                "Si attivano armi e scudi, si spegne il Quantum Drive e la nave è pronta al combattimento"
+            ],
+            "corretta": 3
+        },
+        {
+            "domanda": "Per Power PIP cosa intendiamo?",
+            "opzioni": [
+                "Sono punti che possiamo dare ai motori per aumentarne o diminuirne la spinta in base alle nostre necessità",
+                "Sono armi balistiche",
+                "Sono modalità di fuoco variabili delle armi",
+                "Sono punti che possiamo dare ai vari apparati della nave per aumentarne l'efficienza"
+            ],
+            "corretta": 3
+        },
+        {
+            "domanda": "Quali sono i componenti nave principali modificabili",
+            "opzioni": [
+                "Ali, Motori, Timoni e carrelli",
+                "Generatori di scudi, Generatori di energia, Radiatori e Quantum Drive e armamenti",
+                "Arredamento, Sedili, Letti e Finestrini",
+                "Nulla"
+            ],
+            "corretta": 1
+        },
+        {
+            "domanda": "Come si classificano i componenti nave ed il loro grado?",
+            "opzioni": [
+                "In base al loro utilizzo (Military, Industrial, Civil, Stealth, Competition) e il grado indica le loro prestazioni, valutato su una scala da “A” a “D”",
+                "In base alla loro peso e resistenza ai danni valutata su una scala da “A” a “D”",
+                "In base al loro produttore (Berhing, Hurston Dynamics, Yorm, Aegis Dynamics) e il grado è indicato da quanto è specializzato il negozio che te lo vende (su una scala da “A” a “D”)",
+                "In base al loro prezzo"
+            ],
+            "corretta": 0
+        },
+        {
+            "domanda": "Cosa determina il Size di un componente nave?",
+            "opzioni": [
+                "Il Carico trasportabile dalla nave, poiché avendo un peso dobbiamo fare attenzione a non mettere un componente troppo grosso e troppo pesante",
+                "Lo Spazio utile della nave",
+                "Il Size della nave deve combaciare con il Size del componente",
+                "La Potenza del/dei Power Plant/s"
+            ],
+            "corretta": 2
+        },
+        {
+            "domanda": "Come si classificano e differenziano gli armamenti della nave?",
+            "opzioni": [
+                "Nel loro genere (Ballistic, Distortion, Laser e Tachyon), nella loro tipologia (Gatling, Scattergun, Cannon, Repeater) e nel loro size (da “1” a “10”)",
+                "Come i componenti nave, hanno la stessa catalogazione e metro di valutazione",
+                "In base al produttore (KnightBridge Arms, Hurston Dynamics, Preacher Armaments, ecc..), al size della nave e dei componenti che monta",
+                "In base alla loro rarità e a loro prezzo di vendita"
+            ],
+            "corretta": 0
+        },
+        {
+            "domanda": "Cosa si intende per DPS?",
+            "opzioni": [
+                "Si intende l'efficienza dell'equipaggio di una nave nel comandare e gestire tutti gli apparati di una nave",
+                "Il danno generato dagli armamenti nel tempo, determinato dall'efficienza in combattimento di una nave, dai componenti scelti e da un'ottima strategia",
+                "Sta per “Double Power System”, ed è una condizione momentanea che dona piu' potenza ai motori, utilizzata per ritirarsi velocemente da un combattimento, seminando i nemici",
+                "È una marca di hot dog venduta alle stazioni spaziali"
+            ],
+            "corretta": 1
+        }
+    ]
+}
